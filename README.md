@@ -1,4 +1,4 @@
-# Student Name: TARUN K
+# Name: TARUN K
 
 ## Reg No: 212226040562
 
